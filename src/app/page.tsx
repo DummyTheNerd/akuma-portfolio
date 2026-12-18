@@ -6,6 +6,7 @@ import Projects from "@/components/home/Projects";
 import Qualifications from "@/components/home/Qualifications";
 import Experience from "@/components/home/Experience";
 import Research from "@/components/home/Research";
+import Writing from "@/components/home/Writing";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <Qualifications />
       <Experience />
       <Research />
+      <Writing />
     </main>
   );
 }

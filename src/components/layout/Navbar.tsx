@@ -5,6 +5,7 @@ const navigationLinks = [
   { label: "Qualifications", href: "#qualifications" },
   { label: "Experience", href: "#experience" },
   { label: "Research", href: "#research" },
+  { label: "Writing", href: "#writing"},
 ];
 
 export default function Navbar() {
