@@ -5,6 +5,7 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://akuma-portfolio-suite.vercel.app"),
   title: {
     default: "Akuma Iro Kalu | Medicine, Technology & Innovation",
     template: "%s | Akuma Iro Kalu",
