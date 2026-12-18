@@ -64,7 +64,7 @@ export default function Contact() {
           </a>
 
           <p className="text-sm text-muted">
-            © {new Date().getFullYear()} Akuma Iro Kalu. All rights reserved.
+            © 2026 Akuma Iro Kalu. All rights reserved.
           </p>
 
           <a
